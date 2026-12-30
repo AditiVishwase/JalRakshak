@@ -12,6 +12,7 @@ from pathlib import Path
 from fastapi import Depends, FastAPI, File, HTTPException, Query, UploadFile
 from fastapi.middleware.cors import CORSMiddleware
 from fastapi.responses import JSONResponse, Response
+from fastapi.staticfiles import StaticFiles
 from pydantic import BaseModel
 
 from . import db, engine, dataset_validation
@@ -465,3 +466,8 @@ def dataset_metadata(dataset_id: str) -> dict:
         raise HTTPException(status_code=404, detail="Dataset not found.")
     return {**dataset, "measurement_units": {"pressure_m": "m", "flow_lps": "L/s", "demand_lps": "L/s"}, "network_model": "data/networks/demo_network.inp", "methodology": "See data/README.md for scenario provenance and limitations."}
 
+
+# Built frontend (`npm run build`). Mounted last so the /api routes take precedence.
+FRONTEND_DIR = Path(__file__).resolve().parents[3] / "dist"
+if FRONTEND_DIR.is_dir():
+    app.mount("/", StaticFiles(directory=FRONTEND_DIR, html=True), name="frontend")
