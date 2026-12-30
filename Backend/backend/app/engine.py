@@ -184,8 +184,7 @@ def build_readings(scenario_id: str = "normal_supply", hours: int = 24, variant:
             demand_factor = 1.0
             sensor_status = "online"
             sensor_fault = False
-            tank = tank_state_payload(scenario_id, variant)
-            if tank.get("change_7d_m", 0) > 7.0:
+            if scenario_id == "tank_filling":
                 flow *= 1.22 if 6 <= hour % 24 <= 10 else (0.84 if 11 <= hour % 24 <= 13 else 1.0)
                 pressure_delta = -2.2 if 6 <= hour % 24 <= 10 else 0.0
             elif scenario_id == "abnormal_pressure" and pipe["zone"] in ("Central", "South"):
