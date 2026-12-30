@@ -24,5 +24,6 @@ tree; it defaults to the repository `data/` folder.
 Set `JALRAKSHAK_CORS_ORIGINS` to a comma-separated list of allowed frontend
 origins when hosting outside the default development URLs.
 
-The bundled frontend expects the API at `http://localhost:8000`. Live sensor
+For local frontend work, `npm run dev` proxies `/api` to port 8000. In
+production the root `Dockerfile` builds the frontend and this API serves it. Live sensor
 hardware and production authentication are not included.
