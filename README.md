@@ -1,5 +1,7 @@
 # JalRakshak #
-## Table of Contents
+
+
+### Table of Contents
 
 1. [About](#about)
 2. [Problem Statement](#problem-statement)
