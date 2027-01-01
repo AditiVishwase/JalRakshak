@@ -14,8 +14,8 @@
   <a href="https://jalrakshak-production.up.railway.app/"><b>🌐 Live Application</b></a> •
   <a href="https://github.com/AditiVishwase/JalRakshak"><b>💻 GitHub Repository</b></a> •
   <a href="#demo-flow"><b>🎬 Demo Flow</b></a> •
-  <a href="#system-architecture"><b>🏗️ Architecture</b></a> •
-  <a href="#getting-started"><b>🚀 Get Started</b></a>
+  <a href="https://github.com/AditiVishwase/JalRakshak/blob/main/Architecture/Proposed%20solution.png"><b>🏗️ Architecture</b></a> •
+  
 </p>
 
 ---
