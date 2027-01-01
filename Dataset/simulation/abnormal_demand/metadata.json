@@ -1,0 +1,70 @@
+{
+  "dataset_name": "abnormal_demand",
+  "scenario": "abnormal_demand",
+  "source": "WNTR/EPANET EPANET hydraulic simulation",
+  "network_model": "data/networks/demo_network.inp",
+  "units": {
+    "pressure_m": "metres of water",
+    "flow_lps": "litres per second",
+    "demand_lps": "litres per second",
+    "tank_level_m": "metres",
+    "reservoir_head_m": "metres"
+  },
+  "duration_hours_per_variant": 168,
+  "variant_count": 3,
+  "record_count": 4563,
+  "creation_date": "2026-12-30T07:58:21.336795+00:00",
+  "raw_files": [
+    "data/raw/abnormal_demand/variant-1.csv",
+    "data/raw/abnormal_demand/variant-2.csv",
+    "data/raw/abnormal_demand/variant-3.csv"
+  ],
+  "processed_file": "data/processed/abnormal_demand/readings_processed.csv",
+  "variants": [
+    {
+      "variant": "variant-1",
+      "record_count": 1521,
+      "reservoir_head_m": 98,
+      "duration_hours": 168,
+      "hydraulic_timestep_hours": 1,
+      "ground_truth": {
+        "reservoir_head_m": 98,
+        "demand_factor": 1.6,
+        "affected_nodes": [
+          "J-02",
+          "J-04"
+        ]
+      }
+    },
+    {
+      "variant": "variant-2",
+      "record_count": 1521,
+      "reservoir_head_m": 101,
+      "duration_hours": 168,
+      "hydraulic_timestep_hours": 1,
+      "ground_truth": {
+        "reservoir_head_m": 101,
+        "demand_factor": 0.45,
+        "affected_nodes": [
+          "J-05",
+          "J-06"
+        ]
+      }
+    },
+    {
+      "variant": "variant-3",
+      "record_count": 1521,
+      "reservoir_head_m": 95,
+      "duration_hours": 168,
+      "hydraulic_timestep_hours": 1,
+      "ground_truth": {
+        "reservoir_head_m": 95,
+        "demand_factor": 1.35,
+        "affected_nodes": [
+          "J-01",
+          "J-03"
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+[TITLE]
+JALRAKSHAK sample network - illustrative EPANET model
+
+[JUNCTIONS]
+;ID   Elevation   Demand   Pattern
+J-01  52           12       DAILY
+J-02  48           18       DAILY
+J-03  43           24       DAILY
+J-04  39           16       DAILY
+J-05  46           10       DAILY
+J-06  35           14       DAILY
+
+[RESERVOIRS]
+;ID      Head
+RES-01   98
+
+[TANKS]
+;ID    Elevation  InitLevel  MinLevel  MaxLevel  Diameter  MinVolume
+T-01   31         8          1         15        18        0
+
+[PIPES]
+;ID    Node1   Node2   Length  Diameter  Roughness  MinorLoss  Status
+P-01   RES-01  J-01    820     300       125        0          OPEN
+P-02   J-01    J-02    610     250       120        0          OPEN
+P-03   J-01    J-03    540     250       120        0          OPEN
+P-04   J-03    J-04    730     200       115        0          OPEN
+P-05   J-03    J-05    690     200       115        0          OPEN
+P-06   J-03    J-06    510     200       115        0          OPEN
+P-07   J-02    J-04    620     200       115        0          OPEN
+P-08   J-05    J-06    760     150       110        0          OPEN
+P-09   J-06    T-01    450     250       120        0          OPEN
+
+[PATTERNS]
+;ID     Multipliers (hourly)
+DAILY   0.93  0.90  0.88  0.89  0.93  1.02  1.12  1.18  1.16  1.10  1.04  1.00
+DAILY   0.98  0.96  0.94  0.96  1.02  1.12  1.18  1.13  1.06  1.00  0.97  0.95
+
+[OPTIONS]
+UNITS LPS
+HEADLOSS H-W
+SPECIFIC GRAVITY 1.0
+VISCOSITY 1.0
+TRIALS 40
+ACCURACY 0.001
+UNBALANCED CONTINUE 10
+DEMAND MODEL DDA
+EMITTER EXPONENT 0.5
+
+[TIMES]
+DURATION 168:00
+HYDRAULIC TIMESTEP 01:00
+QUALITY TIMESTEP 00:05
+PATTERN TIMESTEP 01:00
+PATTERN START 00:00
+REPORT TIMESTEP 01:00
+REPORT START 00:00
+START CLOCKTIME 00:00
+STATISTIC NONE
+
+[COORDINATES]
+RES-01  90   205
+J-01    270  115
+J-02    490  105
+J-03    370  265
+J-04    585  290
+J-05    170  380
+J-06    410  430
+T-01    690  425
+
+[END]

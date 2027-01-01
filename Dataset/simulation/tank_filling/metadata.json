@@ -1,0 +1,61 @@
+{
+  "dataset_name": "tank_filling",
+  "scenario": "tank_filling",
+  "source": "WNTR/EPANET EPANET hydraulic simulation",
+  "network_model": "data/networks/demo_network.inp",
+  "units": {
+    "pressure_m": "metres of water",
+    "flow_lps": "litres per second",
+    "demand_lps": "litres per second",
+    "tank_level_m": "metres",
+    "reservoir_head_m": "metres"
+  },
+  "duration_hours_per_variant": 168,
+  "variant_count": 3,
+  "record_count": 4563,
+  "creation_date": "2026-12-30T07:58:09.237254+00:00",
+  "raw_files": [
+    "data/raw/tank_filling/variant-1.csv",
+    "data/raw/tank_filling/variant-2.csv",
+    "data/raw/tank_filling/variant-3.csv"
+  ],
+  "processed_file": "data/processed/tank_filling/readings_processed.csv",
+  "variants": [
+    {
+      "variant": "variant-1",
+      "record_count": 1521,
+      "reservoir_head_m": 98,
+      "duration_hours": 168,
+      "hydraulic_timestep_hours": 1,
+      "ground_truth": {
+        "reservoir_head_m": 98,
+        "demand_factor": 1.0,
+        "tank_init_m": 3
+      }
+    },
+    {
+      "variant": "variant-2",
+      "record_count": 1521,
+      "reservoir_head_m": 101,
+      "duration_hours": 168,
+      "hydraulic_timestep_hours": 1,
+      "ground_truth": {
+        "reservoir_head_m": 101,
+        "demand_factor": 0.98,
+        "tank_init_m": 5
+      }
+    },
+    {
+      "variant": "variant-3",
+      "record_count": 1521,
+      "reservoir_head_m": 95,
+      "duration_hours": 168,
+      "hydraulic_timestep_hours": 1,
+      "ground_truth": {
+        "reservoir_head_m": 95,
+        "demand_factor": 1.03,
+        "tank_init_m": 2
+      }
+    }
+  ]
+}
