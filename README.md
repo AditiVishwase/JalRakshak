@@ -1,12 +1,6 @@
 # 💧 JalRakshak
 ### Intelligent Leak Detection in Intermittent Water Supply Networks
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Project-JalRakshak-0A7B83?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Track-SC--3%20Water-2196F3?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Competition-Incursion%202027-7B61FF?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Status-Working%20Prototype-2E8B57?style=for-the-badge" />
-</p>
 
 <p align="center">
   <b>Smarter Water Monitoring. Explainable Leak Diagnosis. Simulation-Driven Localization.</b>
