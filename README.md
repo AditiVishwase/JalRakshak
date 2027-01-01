@@ -7,6 +7,12 @@
 </p>
 
 <p align="center">
+  <img src="https://img.shields.io/badge/Project-JalRakshak-0A7B83?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Team-AStrix-7B61FF?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Track-SC--3%20Water-2196F3?style=for-the-badge" />
+</p>
+
+<p align="center">
   JalRakshak is a software-based water network intelligence platform that analyses intermittent supply cycles, estimates tank conditions, investigates abnormal network behaviour, and ranks suspected pipeline leaks using hydraulic simulation.
 </p>
 
